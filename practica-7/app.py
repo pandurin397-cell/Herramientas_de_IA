@@ -22,7 +22,7 @@ def clasificar(imagen):
 
 
 # Crear la interfaz web con Gradio
-interfaz = gr.Interface(
+demo = gr.Interface(
     fn=clasificar,
     inputs=gr.Image(type="pil", label="Sube una imagen"),
     outputs=gr.Label(num_top_classes=3, label="Top 3 Predicciones"),
@@ -34,4 +34,4 @@ interfaz = gr.Interface(
 )
 
 if __name__ == "__main__":
-    interfaz.launch()
+    demo.launch(share=True)
