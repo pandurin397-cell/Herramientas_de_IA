@@ -1,0 +1,1 @@
+Añade aquí una captura real de la página «Usar vía API» de la app de la Práctica 7 y guárdala como captura_api.png; se documenta el nombre del archivo en extra-parcial-3/README.md.
